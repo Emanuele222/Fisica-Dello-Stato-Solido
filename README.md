@@ -53,7 +53,7 @@ L'app non è firmata con un certificato a pagamento, quindi **al primo avvio** i
 
 ## Autori
 
-Emanuele Rinna, Carlo Intini, Carlo Alberto Riva, Roberto Filippo.
+Emanuele Rinna, Carlo Intini, Carlo Alberto Riva, Filippo Roberto.
 
 Progetto universitario per il corso di Fisica dello stato solido.
 
