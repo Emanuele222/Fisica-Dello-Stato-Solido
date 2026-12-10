@@ -61,4 +61,4 @@ Progetto universitario per il corso di Fisica dello stato solido.
 
 Realizzata con [Electron](https://www.electronjs.org/), [React](https://react.dev/), [KaTeX](https://katex.org/), [three.js](https://threejs.org/) e [zustand](https://github.com/pmndrs/zustand), tutti distribuiti con licenza MIT.
 
-Questa pagina contiene solo i file di installazione; il codice sorgente non è pubblico.
+Questa pagina contiene solo i file di installazione.
