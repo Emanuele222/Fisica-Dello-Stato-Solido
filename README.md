@@ -4,6 +4,8 @@ Applicazione desktop con **36 simulazioni interattive** di fisica dello stato so
 
 Funziona senza connessione a internet su **macOS, Windows e Linux**.
 
+**▶ [Usala subito nel browser](https://emanuele222.github.io/Fisica-Dello-Stato-Solido/)**, senza installare nulla (consigliato un computer, non un telefono), oppure scarica l'app qui sotto.
+
 ## Scarica
 
 Vai alla pagina **[Releases](../../releases/latest)** e scarica il file del tuo sistema:
@@ -55,10 +57,11 @@ L'app non è firmata con un certificato a pagamento, quindi **al primo avvio** i
 
 Emanuele Rinna, Carlo Intini, Carlo Alberto Riva, Filippo Roberto.
 
-Progetto universitario per il corso di Fisica dello stato solido.
+Progetto universitario realizzato per la prima parte del corso di Fisica dello stato solido, tenuta dal prof. Enzo Mario Di Fabrizio.
 
 ## Crediti
 
 Realizzata con [Electron](https://www.electronjs.org/), [React](https://react.dev/), [KaTeX](https://katex.org/), [three.js](https://threejs.org/) e [zustand](https://github.com/pmndrs/zustand), tutti distribuiti con licenza MIT.
 
 Questa pagina contiene solo i file di installazione.
+
